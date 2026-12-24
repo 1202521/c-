@@ -1,0 +1,22 @@
+项目名称：垃圾分类学习系统
+开发环境：Visual Studio 2026
+编程语言：C++
+项目类型：控制台应用程序
+平台：Windows x64
+
+编译方法：
+打开项目解决方案文件（.sln），
+选择 Debug 和 x64 配置，
+按 Ctrl + Shift + B 编译。
+
+运行方法：
+按 Ctrl + F5 运行程序。
+
+所需文件：
+Item.h
+Item.cpp
+ItemDatabase.h
+ItemDatabase.cpp
+main.cpp
+items.txt
+records.txt

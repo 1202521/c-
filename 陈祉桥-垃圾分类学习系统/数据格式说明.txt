@@ -1,0 +1,11 @@
+name	物品名称
+material	材料
+purpose	用途
+hasBattery	是否含电池，0或1
+category	垃圾类别，0至3
+其中：
+数值	类别
+0	可回收物
+1	有害垃圾（Harmful）
+2	厨余垃圾
+3	其他垃圾
